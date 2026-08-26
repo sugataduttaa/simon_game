@@ -1,0 +1,62 @@
+body{
+    text-align: center;
+}
+.container{
+    height: 55vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    }
+.box{
+    height: 8rem;
+    width: 8rem;
+    cursor: pointer;
+    box-shadow: 0 7px 5px rgba(0, 0, 0, 0.4);
+    transition: 0.15s;
+    border-radius: 20px;
+    margin: 10px;
+}
+.red{
+    background-color: rgb(235, 44, 44);
+}
+.green{
+    background-color: rgb(42, 235, 42);
+}
+.blue{
+    background-color: rgb(43, 43, 238);
+}
+.yellow{
+    background-color: rgb(231, 231, 46);
+}
+
+.gameflash{
+background-color:white;
+}
+
+.userflash{
+    background-color: rgb(79, 121, 51);
+}
+
+.gameover{
+    background-color: rgb(255, 0, 0);
+}
+#gamestart {
+    margin-top: 20px;
+    padding: 10px 22px;
+    border-radius: 8px;
+    background-color: #4a69bd;;
+    color: white;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+#gamestart:hover {
+    background-color: rgb(235, 70, 180);
+}
+
+#gamestart:active {
+    transform: scale(0.97);
+}
