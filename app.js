@@ -87,7 +87,7 @@ function userclick()
     function gameOver()
     {
         h2.innerHTML=`Game over! your score is: <b>${level}</b> 
-        <br> press any key to start the game!`;
+        <br> press play again button to start the game!`;
 
         let body=document.querySelector("body");
         body.classList.add("gameover");
